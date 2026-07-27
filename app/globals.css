@@ -400,6 +400,7 @@ a {
 }
 
 .videos,
+.resources,
 .tools,
 .roadmap,
 .current-build {
@@ -886,6 +887,132 @@ a {
   max-width: 500px;
 }
 
+.resources {
+  background: #0a0a0a;
+}
+
+.resources-heading {
+  align-items: start;
+}
+
+.resources-heading > p {
+  color: var(--muted);
+  line-height: 1.65;
+  margin: 0;
+  max-width: 470px;
+}
+
+.resource-card {
+  background:
+    linear-gradient(rgba(217, 255, 63, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(217, 255, 63, 0.035) 1px, transparent 1px),
+    var(--panel);
+  background-size: 28px 28px;
+  border: 1px solid var(--line);
+  display: grid;
+  gap: clamp(40px, 8vw, 130px);
+  grid-template-columns: minmax(0, 1fr) auto;
+  min-height: 300px;
+  padding: clamp(30px, 4.5vw, 62px);
+  position: relative;
+}
+
+.resource-card::before {
+  background: var(--signal);
+  content: "";
+  height: 3px;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 96px;
+}
+
+.resource-copy {
+  align-self: center;
+  max-width: 760px;
+}
+
+.resource-meta {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.resource-meta > span:first-child {
+  color: var(--signal);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.64rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.resource-status {
+  border: 1px solid #4a4a45;
+  color: #b7b7b2;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  padding: 7px 9px;
+  text-transform: uppercase;
+}
+
+.resource-card h3 {
+  font-size: clamp(2rem, 4vw, 4.4rem);
+  font-weight: 560;
+  letter-spacing: -0.06em;
+  line-height: 0.98;
+  margin: 30px 0 0;
+}
+
+.resource-copy > p {
+  color: var(--muted);
+  line-height: 1.65;
+  margin: 24px 0 0;
+  max-width: 620px;
+}
+
+.resource-actions {
+  align-self: end;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 190px;
+}
+
+.resource-actions > a,
+.resource-actions > span {
+  align-items: center;
+  display: flex;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.67rem;
+  justify-content: space-between;
+  letter-spacing: 0.08em;
+  min-height: 48px;
+  padding: 0 16px;
+  text-transform: uppercase;
+}
+
+.resource-actions > a {
+  background: var(--signal);
+  color: var(--black);
+  font-weight: 700;
+  transition:
+    background 180ms ease,
+    transform 180ms ease;
+}
+
+.resource-actions > a:hover,
+.resource-actions > a:focus-visible {
+  background: var(--ink);
+  transform: translateY(-2px);
+}
+
+.resource-actions > span {
+  border: 1px solid #3b3b38;
+  color: var(--faint);
+}
+
 .roadmap-heading {
   align-items: start;
 }
@@ -1145,8 +1272,20 @@ footer > span {
 
   .video-grid,
   .build-card,
-  .tool-layout {
+  .tool-layout,
+  .resource-card {
     grid-template-columns: 1fr;
+  }
+
+  .resource-actions {
+    align-self: start;
+    flex-direction: row;
+    min-width: 0;
+  }
+
+  .resource-actions > a,
+  .resource-actions > span {
+    min-width: 190px;
   }
 
   .tool-intro {
@@ -1199,6 +1338,15 @@ footer > span {
 
   .video-grid {
     gap: 16px;
+  }
+
+  .resource-actions {
+    flex-direction: column;
+  }
+
+  .resource-actions > a,
+  .resource-actions > span {
+    width: 100%;
   }
 
   .calculator-fields {

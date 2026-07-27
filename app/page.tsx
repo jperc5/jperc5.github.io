@@ -91,6 +91,14 @@ const videos = [
   },
 ];
 
+const featuredResource = {
+  number: "001",
+  title: "Binary arithmetic made easy",
+  description:
+    "A practice worksheet for binary addition, subtraction, multiplication, and division is being built to accompany the newest lesson.",
+  href: "https://www.youtube.com/watch?v=R3G0mjN8PBs",
+};
+
 function LogoMark({
   compact = false,
   full = false,
@@ -119,6 +127,7 @@ export default function Home() {
 
         <nav aria-label="Main navigation">
           <a href="#videos">Videos</a>
+          <a href="#resources">Resources</a>
           <a href="#tools">Tools</a>
           <a href="#roadmap">Roadmap</a>
           <a href="#current-build">Current build</a>
@@ -249,6 +258,38 @@ export default function Home() {
             </a>
           ))}
         </div>
+      </section>
+
+      <section className="resources section-shell" id="resources">
+        <div className="section-heading resources-heading">
+          <div>
+            <p className="section-kicker">jperc resources</p>
+            <h2>Worksheets that follow the lessons.</h2>
+          </div>
+          <p>
+            This section will grow as new resources are created. The first
+            worksheet will support the newest binary arithmetic lesson.
+          </p>
+        </div>
+
+        <article className="resource-card">
+          <div className="resource-copy">
+            <div className="resource-meta">
+              <span>Resource {featuredResource.number}</span>
+              <span className="resource-status">Worksheet coming soon</span>
+            </div>
+            <h3>{featuredResource.title}</h3>
+            <p>{featuredResource.description}</p>
+          </div>
+          <div className="resource-actions">
+            <a href={featuredResource.href} target="_blank" rel="noreferrer">
+              Watch lesson <span aria-hidden="true">↗</span>
+            </a>
+            <span aria-label="Worksheet download not yet available">
+              PDF pending
+            </span>
+          </div>
+        </article>
       </section>
 
       <section className="tools section-shell" id="tools">
