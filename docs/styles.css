@@ -980,8 +980,7 @@ a {
   min-width: 190px;
 }
 
-.resource-actions > a,
-.resource-actions > span {
+.resource-actions > a {
   align-items: center;
   display: flex;
   font-family: var(--font-geist-mono), monospace;
@@ -993,7 +992,7 @@ a {
   text-transform: uppercase;
 }
 
-.resource-actions > a {
+.resource-actions > .resource-download {
   background: var(--signal);
   color: var(--black);
   font-weight: 700;
@@ -1002,15 +1001,26 @@ a {
     transform 180ms ease;
 }
 
-.resource-actions > a:hover,
-.resource-actions > a:focus-visible {
+.resource-actions > .resource-download:hover,
+.resource-actions > .resource-download:focus-visible {
   background: var(--ink);
   transform: translateY(-2px);
 }
 
-.resource-actions > span {
+.resource-actions > .resource-watch {
   border: 1px solid #3b3b38;
-  color: var(--faint);
+  color: #b7b7b2;
+  transition:
+    border-color 180ms ease,
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.resource-actions > .resource-watch:hover,
+.resource-actions > .resource-watch:focus-visible {
+  border-color: var(--signal);
+  color: var(--signal);
+  transform: translateY(-2px);
 }
 
 .roadmap-heading {
@@ -1283,8 +1293,7 @@ footer > span {
     min-width: 0;
   }
 
-  .resource-actions > a,
-  .resource-actions > span {
+  .resource-actions > a {
     min-width: 190px;
   }
 
@@ -1344,8 +1353,7 @@ footer > span {
     flex-direction: column;
   }
 
-  .resource-actions > a,
-  .resource-actions > span {
+  .resource-actions > a {
     width: 100%;
   }
 

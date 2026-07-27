@@ -95,8 +95,9 @@ const featuredResource = {
   number: "001",
   title: "Binary arithmetic made easy",
   description:
-    "A practice worksheet for binary addition, subtraction, multiplication, and division is being built to accompany the newest lesson.",
+    "Download this four-page challenge worksheet to practice binary addition, subtraction, multiplication, division, and complements.",
   href: "https://www.youtube.com/watch?v=R3G0mjN8PBs",
+  worksheetHref: "/resources/binary-arithmetic-challenge-worksheet.pdf",
 };
 
 function LogoMark({
@@ -276,18 +277,27 @@ export default function Home() {
           <div className="resource-copy">
             <div className="resource-meta">
               <span>Resource {featuredResource.number}</span>
-              <span className="resource-status">Worksheet coming soon</span>
+              <span className="resource-status">Free PDF · 4 pages</span>
             </div>
             <h3>{featuredResource.title}</h3>
             <p>{featuredResource.description}</p>
           </div>
           <div className="resource-actions">
-            <a href={featuredResource.href} target="_blank" rel="noreferrer">
+            <a
+              className="resource-download"
+              href={featuredResource.worksheetHref}
+              download
+            >
+              Download worksheet <span aria-hidden="true">↓</span>
+            </a>
+            <a
+              className="resource-watch"
+              href={featuredResource.href}
+              target="_blank"
+              rel="noreferrer"
+            >
               Watch lesson <span aria-hidden="true">↗</span>
             </a>
-            <span aria-label="Worksheet download not yet available">
-              PDF pending
-            </span>
           </div>
         </article>
       </section>

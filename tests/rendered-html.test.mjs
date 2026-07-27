@@ -38,7 +38,12 @@ test("server-renders the jperc homepage", async () => {
   assert.match(html, /Binary arithmetic made easy/);
   assert.match(html, /watch\?v=R3G0mjN8PBs/);
   assert.match(html, /jperc resources/i);
-  assert.match(html, /Worksheet coming soon/);
+  assert.match(html, /Download worksheet/);
+  assert.match(
+    html,
+    /href="\/resources\/binary-arithmetic-challenge-worksheet\.pdf"/,
+  );
+  assert.doesNotMatch(html, /Worksheet coming soon|PDF pending/);
   assert.match(html, /src="\/jperc-logo\.png"/);
   assert.match(html, /href="https:\/\/www\.youtube\.com\/@jperc5"/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/i);
