@@ -688,7 +688,7 @@ a {
 .video-grid {
   display: grid;
   gap: 22px;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .video-card {
@@ -713,6 +713,25 @@ a {
   justify-content: center;
   overflow: hidden;
   position: relative;
+}
+
+.video-thumbnail {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.video-arithmetic::after {
+  background: linear-gradient(180deg, transparent 58%, rgba(7, 7, 7, 0.42));
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+}
+
+.video-arithmetic .play-mark,
+.video-arithmetic .video-number {
+  z-index: 1;
 }
 
 .video-binary {

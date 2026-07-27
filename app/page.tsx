@@ -38,9 +38,25 @@ const roadmap = [
 const videos = [
   {
     eyebrow: "Digital systems 101",
+    title: "Binary arithmetic made easy",
+    description:
+      "Add, subtract, multiply, and divide binary numbers through clear, worked examples.",
+    href: "https://www.youtube.com/watch?v=R3G0mjN8PBs",
+    className: "video-arithmetic",
+    visual: (
+      <img
+        className="video-thumbnail"
+        src="https://i.ytimg.com/vi/R3G0mjN8PBs/hqdefault.jpg"
+        alt=""
+      />
+    ),
+  },
+  {
+    eyebrow: "Digital systems 101",
     title: "Why computers use 0s and 1s",
     description:
       "A beginner-first walkthrough of binary numbers and the logic underneath modern computers.",
+    href: "https://www.youtube.com/watch?v=u122SNT3mh4",
     className: "video-binary",
     visual: (
       <div className="binary-visual" aria-hidden="true">
@@ -57,6 +73,7 @@ const videos = [
     title: "Power vs. energy",
     description:
       "The practical difference between kW and kWh, explained without hiding behind jargon.",
+    href: "https://www.youtube.com/watch?v=cKtaFFwXw1o",
     className: "video-energy",
     visual: (
       <div className="energy-visual" aria-hidden="true">
@@ -211,7 +228,7 @@ export default function Home() {
           {videos.map((video, index) => (
             <a
               className="video-card"
-              href="https://www.youtube.com/@jperc5"
+              href={video.href}
               target="_blank"
               rel="noreferrer"
               key={video.title}
