@@ -35,6 +35,9 @@ test("server-renders the jperc homepage", async () => {
   assert.match(html, /Power × time = energy\./);
   assert.match(html, /Energy calculator/);
   assert.match(html, /Commercial office energy model/);
+  assert.match(html, /Student personal project/);
+  assert.match(html, /fictional commercial building/);
+  assert.match(html, /not for construction or permitting/);
   assert.match(html, /Binary arithmetic made easy/);
   assert.match(html, /watch\?v=R3G0mjN8PBs/);
   assert.match(html, /jperc resources/i);

@@ -371,10 +371,17 @@ export default function Home() {
             <p className="section-kicker">Current build · Project 001</p>
             <h2>Commercial office energy model</h2>
             <p>
-              A conceptual case study exploring how a commercial building uses
-              electricity, what creates peak demand, and which retrofit ideas
-              could be worth investigating.
+              A self-directed student project exploring how a fictional
+              commercial building uses electricity, what creates peak demand,
+              and which retrofit ideas could be worth investigating.
             </p>
+            <aside className="project-note" aria-label="Project scope">
+              <strong>Student personal project</strong>
+              <span>
+                Conceptual and educational only—not professional engineering
+                advice and not for construction or permitting.
+              </span>
+            </aside>
             <div className="build-status">
               <span className="live-dot" aria-hidden="true" />
               In progress

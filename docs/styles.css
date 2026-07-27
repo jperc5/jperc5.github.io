@@ -1130,6 +1130,28 @@ a {
   max-width: 540px;
 }
 
+.project-note {
+  border-left: 3px solid var(--black);
+  display: grid;
+  gap: 7px;
+  margin-top: 30px;
+  max-width: 540px;
+  padding: 4px 0 4px 16px;
+}
+
+.project-note strong {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.project-note span {
+  color: #32390f;
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
 .build-status {
   align-items: center;
   display: flex;
