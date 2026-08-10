@@ -1,7 +1,7 @@
 :root {
   --background: #050505;
   --foreground: #f4f4ef;
-  --signal: #d9ff3f;
+  --signal: #00b7ff;
 }
 
 * {
@@ -43,6 +43,7 @@ body {
 
 .holding-page::before {
   background: var(--signal);
+  box-shadow: 0 0 24px rgba(0, 183, 255, 0.5);
   content: "";
   height: 4px;
   left: clamp(28px, 6vw, 92px);
@@ -58,6 +59,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.22em;
   margin: 0 0 clamp(24px, 4vw, 54px);
+  text-shadow: 0 0 18px rgba(0, 183, 255, 0.4);
 }
 
 h1 {
@@ -71,6 +73,7 @@ h1 {
 
 h1 span {
   color: var(--signal);
+  text-shadow: 0 0 26px rgba(0, 183, 255, 0.42);
 }
 
 @media (max-width: 600px) {
